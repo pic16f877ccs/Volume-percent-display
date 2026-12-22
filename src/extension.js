@@ -81,6 +81,7 @@ export const VolumePercentOsdWindow = GObject.registerClass(
         this._label.add_style_class_name('osd-window-label');
         this._emptyBox = null;
         this._rightBox = null;
+        this._disable = false;
 
         this._positionMoved();
         this._setLabelPercent(null);

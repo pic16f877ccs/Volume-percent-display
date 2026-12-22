@@ -33,6 +33,7 @@ nested() {
     local first_arg="${1}"
 
     echo '...'
+
     export MUTTER_DEBUG_NUM_DUMMY_MONITORS=1 
 
     if [ "$(gnome-shell --version | awk '{print int($3)}')" -ge 49 ]; then
@@ -52,7 +53,6 @@ nested() {
             export MUTTER_DEBUG_DUMMY_MONITOR_SCALES=2.0 
         fi
 
-        export MUTTER_DEBUG_NUM_DUMMY_MONITORS=1 
         dbus-run-session -- gnome-shell --unsafe-mode --nested --wayland --no-x11
     fi
 }
